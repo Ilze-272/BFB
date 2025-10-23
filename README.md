@@ -195,32 +195,20 @@ erDiagram
    sqlite3 foodshare.db "SELECT * FROM food_listings;"
    ```
 
-## Limitations
-
-This is a **static POC** with the following limitations:
-- No backend server or API
-- No database connection (schema provided for reference)
-- No user authentication or session management
-- No form submissions or data persistence
-- No real-time updates or dynamic content
-- No JavaScript interactivity (forms don't submit, buttons don't perform actions)
-
 ## Next Steps for Full Implementation
 
 To turn this POC into a fully functional application:
 
 1. **Backend Development**:
-   - Set up a Node.js/Express or Python/Flask server
+   - Set up a Python/Flask server
    - Implement RESTful API endpoints
-   - Connect SQLite database with ORM (Sequelize, SQLAlchemy)
+   - Connect SQLite database
 
 2. **User Authentication**:
    - Add user registration and login
    - Implement role-based access control (donor vs recipient)
-   - Session management with JWT tokens
 
 3. **Dynamic Functionality**:
-   - AJAX/Fetch API for listing creation and browsing
    - Real-time reservation system
    - Search and filter functionality
    - Image upload and storage
@@ -231,19 +219,7 @@ To turn this POC into a fully functional application:
    - User profiles and ratings
    - Admin dashboard for moderation
 
-5. **Deployment**:
-   - Host on cloud platform (AWS, Azure, Heroku)
-   - Set up CI/CD pipeline
-   - Domain name and SSL certificate
-   - Analytics and monitoring
 
-## Contributing
-
-This is a POC project for demonstration purposes. If you'd like to contribute or have suggestions, please reach out!
-
-## License
-
-This project is for educational and demonstration purposes.
 
 ---
 
